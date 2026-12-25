@@ -1,0 +1,8 @@
+{
+  "objects": {
+    "002": "TASK_30_WAIST_APPROACH_HELDOUT",
+    "021": "TASK_31_BOTTLE_TRANSFER"
+  },
+  "added_group": "waist 0 deg throughout; original distance then 50 mm then 35 mm if no plan; original final retreat; stop after execution",
+  "same_plan": "reuse identical deterministic fixed-waist run when it already had a plan"
+}

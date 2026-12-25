@@ -1,0 +1,49 @@
+{
+  "jobs": [
+    [
+      "021",
+      12,
+      "depth"
+    ],
+    [
+      "021",
+      12,
+      "known"
+    ],
+    [
+      "021",
+      14,
+      "depth"
+    ],
+    [
+      "021",
+      14,
+      "known"
+    ],
+    [
+      "002",
+      14,
+      "depth"
+    ],
+    [
+      "021",
+      16,
+      "depth"
+    ]
+  ],
+  "seed_count": 25,
+  "direction_degrees": [
+    -15,
+    15,
+    -30,
+    30,
+    -45,
+    45
+  ],
+  "groups": [
+    "A original",
+    "B seed only with original geometry",
+    "C direction only with original seed"
+  ],
+  "input": "Replayed TASK_32 depth estimates; known pose diagnostic only. Same hand, grasp endpoint, retreat vector, control, criteria and original four tilt/distance options."
+}

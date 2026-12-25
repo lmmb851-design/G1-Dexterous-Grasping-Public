@@ -1,0 +1,11 @@
+object,pool,scenes,plan,oracle_place,oracle_lift,lr_place,lr_lift,routes,routed_failures
+ALL,old,24,144,6,10,6,6,"{""oblique_staged"": 6, ""three_finger"": 18}","{""ok"": 12, ""no_opposition"": 6}"
+ALL,expanded,24,144,17,18,17,17,"{""oblique_staged"": 6, ""three_finger"": 18}","{""ok"": 1, ""no_opposition"": 6}"
+007,old,6,36,6,6,6,6,"{""oblique_staged"": 6}",{}
+007,expanded,6,36,6,6,6,6,"{""oblique_staged"": 6}",{}
+012,old,6,36,0,3,0,0,"{""three_finger"": 6}","{""ok"": 6}"
+012,expanded,6,36,5,6,5,5,"{""three_finger"": 6}","{""ok"": 1}"
+014,old,6,36,0,1,0,0,"{""three_finger"": 6}","{""ok"": 6}"
+014,expanded,6,36,6,6,6,6,"{""three_finger"": 6}",{}
+015,old,6,36,0,0,0,0,"{""three_finger"": 6}","{""no_opposition"": 6}"
+015,expanded,6,36,0,0,0,0,"{""three_finger"": 6}","{""no_opposition"": 6}"

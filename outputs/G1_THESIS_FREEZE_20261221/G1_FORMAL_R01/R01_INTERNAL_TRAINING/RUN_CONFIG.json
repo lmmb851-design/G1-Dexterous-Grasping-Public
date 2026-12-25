@@ -1,0 +1,7 @@
+{
+  "split": {"input": "../R01_FEATURES/PREGRASP_FEATURES_R01.npz", "fit_rows": 4522, "validation_rows": 1128, "validation_scenes": 192, "test_sealed": true},
+  "label": "qualified stable lift; placement is reported separately, not trained on",
+  "models": {"A": "exact uniform expectation", "B": "frozen geometry", "C": "LR", "D": "PointNet+MLP", "E": "LR+local", "F": "PointNet+MLP+local", "G": "frozen Utonia Tiny+MLP", "H": "frozen Utonia Tiny+MLP+local"},
+  "fit": {"seeds": [37,137,237,337,437], "neural_epochs": 80, "optimizer": "full gradient using 256-row accumulation, AdamW", "lr": 0.003, "weight_decay": 0.01, "lr_baseline_C": 1, "utonia_pca_dims": 32, "fit_only_scaling_and_pca": true, "epoch_selection": "fixed epoch 80"},
+  "metrics": {"auc_target": "qualified stable lift", "pr_auc": "trapezoidal PR-AUC and average precision; A uses prevalence as random expected reference; undefined for single class", "within_scene_rank": "macro over scenes with both labels, ties count 0.5; each seed scored independently", "top1": "all 192 scenes, including no eligible candidates; one first pick, tie resolved by order of frozen input", "oracle": "separate scene max for each respective outcome", "sd": "sample standard deviation across five neural-seed runs, blank for fixed baselines", "timing": "workstation CPU single-candidate scoring from prepared features (A: draw index; B: formula; neural head for Utonia); frozen GPU cache extraction time separately in UTONIA_CACHE.json"}
+}

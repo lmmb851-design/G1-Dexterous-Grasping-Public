@@ -1,0 +1,10 @@
+group,scenes,pairs,shared_plan,shared_lift,fixed_place,feedback_place,fixed_upright,feedback_upright,fixed_upright_among_lift,feedback_upright_among_lift,feedback_only_upright,fixed_only_upright,fixed_topple_after_lift,feedback_topple_after_lift,baseline_topple_recovered_upright,baseline_topple_no_topple_but_failed,baseline_topple_still_toppled,newly_toppled,feedback_gated_hold,feedback_release_but_failed_upright
+all,36,108,89,62,51,57,51,57,51,57,7,1,1,0,0,1,0,0,0,5
+002,12,36,36,24,24,24,24,24,24,24,0,0,0,0,0,0,0,0,0,0
+004,12,36,31,19,15,18,15,18,15,18,3,0,1,0,0,1,0,0,0,1
+021,12,36,22,19,12,15,12,15,12,15,4,1,0,0,0,0,0,0,0,4
+normal,18,54,54,38,29,35,29,35,29,35,7,1,0,0,0,0,0,0,0,3
+hard,18,54,35,24,22,22,22,22,22,22,0,0,1,0,0,1,0,0,0,2
+original,36,36,32,29,29,29,29,29,29,29,0,0,0,0,0,0,0,0,0,0
+side_right,36,36,25,18,14,17,14,17,14,17,4,1,0,0,0,0,0,0,0,1
+tripod,36,36,32,15,8,11,8,11,8,11,3,0,1,0,0,1,0,0,0,4

@@ -1,0 +1,72 @@
+{
+  "near_duplicate_definition": {
+    "translation_mm": 5,
+    "rotation_deg": 5,
+    "approach_deg": 5,
+    "finger_rad_max": 0.05
+  },
+  "strict_edges": [],
+  "sensitivity_10mm_10deg_point1rad": [],
+  "components": [
+    [
+      "high"
+    ],
+    [
+      "lighter_close"
+    ],
+    [
+      "low"
+    ],
+    [
+      "original"
+    ],
+    [
+      "side_left"
+    ],
+    [
+      "side_right"
+    ],
+    [
+      "tripod"
+    ]
+  ],
+  "folds": [
+    [
+      "high",
+      "original",
+      "tripod"
+    ],
+    [
+      "lighter_close",
+      "side_left"
+    ],
+    [
+      "low",
+      "side_right"
+    ]
+  ],
+  "method": "fixed sorted components, round robin three folds; no label balancing or selection",
+  "rows": [
+    {
+      "fold": 1,
+      "fit": 2390,
+      "test": 536,
+      "with_candidates": 186,
+      "with_multiple": 176
+    },
+    {
+      "fold": 2,
+      "fit": 3115,
+      "test": 350,
+      "with_candidates": 191,
+      "with_multiple": 159
+    },
+    {
+      "fold": 3,
+      "fit": 3539,
+      "test": 242,
+      "with_candidates": 154,
+      "with_multiple": 88
+    }
+  ]
+}

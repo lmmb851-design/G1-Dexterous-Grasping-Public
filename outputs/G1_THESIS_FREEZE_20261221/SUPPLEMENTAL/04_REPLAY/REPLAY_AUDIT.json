@@ -1,0 +1,14 @@
+{
+  "case": "B12",
+  "fallback_deg": -15,
+  "trial_trajectory_max_abs_delta": {
+    "object_and_wrist": 0.0,
+    "contacts": 0.0,
+    "preface": 0.0,
+    "preface_contacts": 0.0
+  },
+  "snapshot_count": 875,
+  "failed_static_case": "B14",
+  "sim_motion": true,
+  "hardware": false
+}

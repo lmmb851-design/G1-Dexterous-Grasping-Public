@@ -1,0 +1,696 @@
+{
+  "study": "P54S supplementary known-object tripod tipping stress set",
+  "seed": 541223,
+  "objects": [
+    "004"
+  ],
+  "families": [
+    "tripod"
+  ],
+  "scenes_per_object_per_band": 18,
+  "minimum_xy_separation_mm": 3.0,
+  "bounds_xy_m_yaw_deg": {
+    "normal": [
+      [
+        0.28717924683411866,
+        0.34089710069087703
+      ],
+      [
+        -0.2927794684200012,
+        -0.2467342872938494
+      ],
+      [
+        -11.66879338968021,
+        10.210487833887218
+      ]
+    ],
+    "hard": [
+      [
+        0.3360786072187968,
+        0.3607234468312367
+      ],
+      [
+        -0.31201126015750036,
+        -0.2777200750305158
+      ],
+      [
+        18.154603929498645,
+        41.29347533612352
+      ]
+    ]
+  },
+  "history_pose_counts": {
+    "004": 148
+  },
+  "historical_sources_sha256": {
+    "R01_FROZEN_BATCH/train_base_SCENES.csv": "a8d3888d58dcbed5ae2d2546bdd190d7ce9754ff0f1d35ea34f184469082b41e",
+    "R01_FROZEN_BATCH/train_reserve_SCENES.csv": "2e6ebd8923d01fdb662a1b844d86ca9aeac4066b3d4713c87bdd8b3ac2ff90e6",
+    "outputs/TASK_23_G1_NEW_POSE_PAIR/PRESET.json": "40d1c7011229a31e197e5a36fee7bf9780f4e2ce9f4fec47cb2b85f9300d199a",
+    "outputs/TASK_23B_G1_EDGE_POSE_PAIR/PRESET.json": "7bdacd06bd52e5c0efe088c366f63d33776b730cd6fc8a7b3c5d4f2e40b25897",
+    "outputs/TASK_28_WAIST_HELDOUT/PROTOCOL.json": "c3e9fda3c7c8c51e10a4c92425b00db442b59491a673cbdf6f6c6a5cfc129276",
+    "outputs/TASK_30_WAIST_APPROACH_HELDOUT/PROTOCOL.json": "89d65630a975bd955f2c427e3ce46ba766b8e67e8343fbe7e781edb40bc903f2",
+    "outputs/TASK_31_BOTTLE_TRANSFER/PROTOCOL.json": "e40d45d5d2d848fb4b39aad644f99b6d16adde560584d2a0754f4fecbbe15217",
+    "outputs/TASK_11A_REVO_BENCH/REPEAT.csv": "3b47f97e4fb29e8b3fd1945f1c90424397826d86a5bd83a1c44dd74f779a6502",
+    "outputs/TASK_53_PLACEMENT_POSE_COMPENSATION/CASES.json": "39396315867747d0c36c3c18bd0c502c278a0fcce2562d94e139dd1c7b1f6258",
+    "R01_FROZEN_BATCH/PROTOCOL_FREEZE.json": "cb460ad55901121f62e8fb995d3ef773e9d2f79247868af1b789d93b8ed7cb04",
+    "outputs/TASK_36_RANKING_LABEL_EXPANSION/PROTOCOL.json": "29be89c04d65f9ce306a24690b938f0d87bc984b8812e3172ca7eb03f49a6e3f"
+  },
+  "runtime_source_sha256": {
+    "TASK_53_PLACEMENT_POSE_COMPENSATION/controller.py": "dd686c92f62a75b7adecac74901cd0f6ca8f300fb392e0c685d5b503108adbd1",
+    "TASK_53_PLACEMENT_POSE_COMPENSATION/run.py": "126959ff5bdd6397b149f6e6a51371aee3a98dd78e02ba8d9fdf7ce3ccae86e1",
+    "TASK_36_RANKING_LABEL_EXPANSION/run.py": "a4d7afdb58b4b36f96f6ba6e4c1bdc388441a10378e12615ffeb684040d222bb",
+    "TASK_35_CANDIDATE_DIVERSITY/run.py": "541ddba2ba0d6cc647032d3826aba2d43e5dd907c8244a0871eaa162bccd05a1",
+    "TASK_32_RGBD_POSE_PAIR/run.py": "d4bcb652ebc83bb1c6dc018f3e364f494a5307fb5d9769b67b3437e55f5e241a",
+    "TASK_26_WAIST_DYNAMIC/run.py": "da98c497185384a58368fd9464fed31a45f8d149ac3b93c91a9b2146ca802e34",
+    "TASK_11A_REVO_BENCH/run.py": "cc50dfce0edab1d47896241473ad341aa2aebfe2c6e5f27d677eb025d15dc6ae",
+    "TASK_11A_REVO_BENCH/monitor.cpp": "54b2d69be4947a69d3c8ad6840a22952bd2cbb31789d54266d0dfc617f812915"
+  },
+  "reference_candidates": {
+    "004": {
+      "palm_relative_pose": [
+        -0.0841211793940031,
+        -0.02287357869497802,
+        0.0006318298217123949,
+        0.5695582166483009,
+        0.5053632389341812,
+        0.4222914567236971,
+        0.49181435538273877
+      ],
+      "approach_direction": [
+        0.0374657183380376,
+        0.999297809872941,
+        -0.0004551181809260157
+      ],
+      "pregrasp_distance": 0.08067161319528807,
+      "hand_pregrasp_6d": [
+        0.035279816683761706,
+        0.2501985645790751,
+        0.02901597306201004,
+        0.08080052709786316,
+        0.08208809260934082,
+        0.01820733969395132
+      ],
+      "hand_close_6d": [
+        0.6034385973214351,
+        1.010558206485038,
+        1.1236260386905634,
+        1.327522393232786,
+        1.3831345984872057,
+        1.3562163042938928
+      ],
+      "source": "TASK05_Y2_004_041_1_0_0"
+    }
+  },
+  "scenes": [
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_00",
+      "band": "normal",
+      "truth": [
+        0.3062892,
+        -0.2527209,
+        0.928065176673018,
+        0.9975749288270791,
+        0.0,
+        0.0,
+        0.06960072826952361
+      ],
+      "yaw_deg": 7.9821094,
+      "min_previous_xy_mm": 3.672803389782842
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_01",
+      "band": "normal",
+      "truth": [
+        0.3082961,
+        -0.2579901,
+        0.928065176673018,
+        0.9978762882069675,
+        0.0,
+        0.0,
+        0.06513764989838983
+      ],
+      "yaw_deg": 7.4695133,
+      "min_previous_xy_mm": 4.16076887125449
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_02",
+      "band": "normal",
+      "truth": [
+        0.330195,
+        -0.2826243,
+        0.928065176673018,
+        0.9992599023853459,
+        0.0,
+        0.0,
+        0.03846618625271954
+      ],
+      "yaw_deg": 4.408988,
+      "min_previous_xy_mm": 7.203307074531781
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_03",
+      "band": "normal",
+      "truth": [
+        0.3080757,
+        -0.2628277,
+        0.928065176673018,
+        0.9985376330870992,
+        0.0,
+        0.0,
+        0.054061033183001844
+      ],
+      "yaw_deg": 6.1979596,
+      "min_previous_xy_mm": 3.748303270814687
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_04",
+      "band": "normal",
+      "truth": [
+        0.2924039,
+        -0.2920941,
+        0.928065176673018,
+        0.9995882154329861,
+        0.0,
+        0.0,
+        -0.028694939754214624
+      ],
+      "yaw_deg": -3.2886493,
+      "min_previous_xy_mm": 7.427503397508486
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_05",
+      "band": "normal",
+      "truth": [
+        0.3119746,
+        -0.2595189,
+        0.928065176673018,
+        0.9996897034411972,
+        0.0,
+        0.0,
+        -0.0249097738578871
+      ],
+      "yaw_deg": -2.8547451,
+      "min_previous_xy_mm": 3.4597069153325912
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_06",
+      "band": "normal",
+      "truth": [
+        0.3371843,
+        -0.2704528,
+        0.928065176673018,
+        0.9983855584139852,
+        0.0,
+        0.0,
+        0.05680032350607509
+      ],
+      "yaw_deg": 6.5123426,
+      "min_previous_xy_mm": 3.8868066712920077
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_07",
+      "band": "normal",
+      "truth": [
+        0.3368118,
+        -0.2533293,
+        0.928065176673018,
+        0.9974396252174935,
+        0.0,
+        0.0,
+        -0.07151359343499665
+      ],
+      "yaw_deg": -8.2018553,
+      "min_previous_xy_mm": 3.815464644050562
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_08",
+      "band": "normal",
+      "truth": [
+        0.3303207,
+        -0.291402,
+        0.928065176673018,
+        0.9999970174155762,
+        0.0,
+        0.0,
+        -0.0024423676938173876
+      ],
+      "yaw_deg": -0.279875,
+      "min_previous_xy_mm": 6.403256262246578
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_09",
+      "band": "normal",
+      "truth": [
+        0.3161667,
+        -0.2736404,
+        0.928065176673018,
+        0.9999307357515974,
+        0.0,
+        0.0,
+        -0.011769609138326075
+      ],
+      "yaw_deg": -1.348729,
+      "min_previous_xy_mm": 3.822787078820891
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_10",
+      "band": "normal",
+      "truth": [
+        0.3011446,
+        -0.2768092,
+        0.928065176673018,
+        0.9998549960639582,
+        0.0,
+        0.0,
+        0.017029000145105756
+      ],
+      "yaw_deg": 1.951474,
+      "min_previous_xy_mm": 3.1234666404231906
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_11",
+      "band": "normal",
+      "truth": [
+        0.2988363,
+        -0.2739342,
+        0.928065176673018,
+        0.9974085457002488,
+        0.0,
+        0.0,
+        0.07194576404566606
+      ],
+      "yaw_deg": 8.2515063,
+      "min_previous_xy_mm": 5.263836753737745
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_12",
+      "band": "normal",
+      "truth": [
+        0.3333721,
+        -0.2802502,
+        0.928065176673018,
+        0.9965665826844097,
+        0.0,
+        0.0,
+        0.08279520684627614
+      ],
+      "yaw_deg": 9.4985051,
+      "min_previous_xy_mm": 5.106297810547279
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_13",
+      "band": "normal",
+      "truth": [
+        0.3291506,
+        -0.2544884,
+        0.928065176673018,
+        0.9989583643455593,
+        0.0,
+        0.0,
+        -0.0456309796524784
+      ],
+      "yaw_deg": -5.2307414,
+      "min_previous_xy_mm": 3.040129235739831
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_14",
+      "band": "normal",
+      "truth": [
+        0.3284526,
+        -0.2623742,
+        0.928065176673018,
+        0.9981511086074677,
+        0.0,
+        0.0,
+        -0.06078128318555984
+      ],
+      "yaw_deg": -6.9693177,
+      "min_previous_xy_mm": 3.7599990994323216
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_15",
+      "band": "normal",
+      "truth": [
+        0.338046,
+        -0.2875295,
+        0.928065176673018,
+        0.9994715053453137,
+        0.0,
+        0.0,
+        -0.032507076195385294
+      ],
+      "yaw_deg": -3.7256929,
+      "min_previous_xy_mm": 3.5673846232218756
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_16",
+      "band": "normal",
+      "truth": [
+        0.3327876,
+        -0.2706809,
+        0.928065176673018,
+        0.9999904208917358,
+        0.0,
+        0.0,
+        -0.004376999516667503
+      ],
+      "yaw_deg": -0.5015688,
+      "min_previous_xy_mm": 4.597974782761891
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_normal_17",
+      "band": "normal",
+      "truth": [
+        0.3219235,
+        -0.2778097,
+        0.928065176673018,
+        0.9987398718949649,
+        0.0,
+        0.0,
+        -0.05018633566249851
+      ],
+      "yaw_deg": -5.7533473,
+      "min_previous_xy_mm": 3.8539469249069827
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_00",
+      "band": "hard",
+      "truth": [
+        0.3437022,
+        -0.2806374,
+        0.928065176673018,
+        0.9756829246494441,
+        0.0,
+        0.0,
+        0.2191867481110738
+      ],
+      "yaw_deg": 25.3225426,
+      "min_previous_xy_mm": 3.1234801824247223
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_01",
+      "band": "hard",
+      "truth": [
+        0.3516353,
+        -0.2783027,
+        0.928065176673018,
+        0.9605994311443173,
+        0.0,
+        0.0,
+        0.27793656269950145
+      ],
+      "yaw_deg": 32.2741817,
+      "min_previous_xy_mm": 3.355744288529754
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_02",
+      "band": "hard",
+      "truth": [
+        0.3369313,
+        -0.3034208,
+        0.928065176673018,
+        0.9743307995808802,
+        0.0,
+        0.0,
+        0.22512106295964987
+      ],
+      "yaw_deg": 26.0199944,
+      "min_previous_xy_mm": 3.3407625072728337
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_03",
+      "band": "hard",
+      "truth": [
+        0.3533854,
+        -0.2918557,
+        0.928065176673018,
+        0.9848717756228997,
+        0.0,
+        0.0,
+        0.17328469517356854
+      ],
+      "yaw_deg": 19.9577068,
+      "min_previous_xy_mm": 3.3237776474968586
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_04",
+      "band": "hard",
+      "truth": [
+        0.3591188,
+        -0.2809868,
+        0.928065176673018,
+        0.9629008098466166,
+        0.0,
+        0.0,
+        0.26985557321784154
+      ],
+      "yaw_deg": 31.3113456,
+      "min_previous_xy_mm": 3.3096960092263767
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_05",
+      "band": "hard",
+      "truth": [
+        0.3514326,
+        -0.2971445,
+        0.928065176673018,
+        0.9551647136005759,
+        0.0,
+        0.0,
+        0.2960749396560435
+      ],
+      "yaw_deg": 34.4440133,
+      "min_previous_xy_mm": 3.689893486267572
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_06",
+      "band": "hard",
+      "truth": [
+        0.3593912,
+        -0.3104202,
+        0.928065176673018,
+        0.9632776030013666,
+        0.0,
+        0.0,
+        0.2685074664808067
+      ],
+      "yaw_deg": 31.1509434,
+      "min_previous_xy_mm": 3.0681435233704595
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_07",
+      "band": "hard",
+      "truth": [
+        0.3363977,
+        -0.2847889,
+        0.928065176673018,
+        0.9441967369634121,
+        0.0,
+        0.0,
+        0.32938203033505803
+      ],
+      "yaw_deg": 38.4625431,
+      "min_previous_xy_mm": 4.578386364211725
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_08",
+      "band": "hard",
+      "truth": [
+        0.3530708,
+        -0.3118435,
+        0.928065176673018,
+        0.939640862690039,
+        0.0,
+        0.0,
+        0.3421623140603291
+      ],
+      "yaw_deg": 40.0173376,
+      "min_previous_xy_mm": 3.442640761101852
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_09",
+      "band": "hard",
+      "truth": [
+        0.3598551,
+        -0.2988085,
+        0.928065176673018,
+        0.9859773215559028,
+        0.0,
+        0.0,
+        0.1668793617480842
+      ],
+      "yaw_deg": 19.2128557,
+      "min_previous_xy_mm": 4.291200041946303
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_10",
+      "band": "hard",
+      "truth": [
+        0.3420487,
+        -0.3087033,
+        0.928065176673018,
+        0.9586691076475535,
+        0.0,
+        0.0,
+        0.28452335939645335
+      ],
+      "yaw_deg": 33.0607192,
+      "min_previous_xy_mm": 3.5832476023853195
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_11",
+      "band": "hard",
+      "truth": [
+        0.3577267,
+        -0.2778048,
+        0.928065176673018,
+        0.9628480906494176,
+        0.0,
+        0.0,
+        0.27004361561194334
+      ],
+      "yaw_deg": 31.3337245,
+      "min_previous_xy_mm": 3.2213641858520243
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_12",
+      "band": "hard",
+      "truth": [
+        0.3430747,
+        -0.3010227,
+        0.928065176673018,
+        0.9616621525149971,
+        0.0,
+        0.0,
+        0.274236949407301
+      ],
+      "yaw_deg": 31.833093,
+      "min_previous_xy_mm": 3.2028757968425947
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_13",
+      "band": "hard",
+      "truth": [
+        0.3555561,
+        -0.2888685,
+        0.928065176673018,
+        0.9540505118027379,
+        0.0,
+        0.0,
+        0.2996458258159685
+      ],
+      "yaw_deg": 34.8726637,
+      "min_previous_xy_mm": 3.183077658493418
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_14",
+      "band": "hard",
+      "truth": [
+        0.347685,
+        -0.2973032,
+        0.928065176673018,
+        0.9673538241127965,
+        0.0,
+        0.0,
+        0.2534296331811829
+      ],
+      "yaw_deg": 29.3611069,
+      "min_previous_xy_mm": 3.074376367655714
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_15",
+      "band": "hard",
+      "truth": [
+        0.353669,
+        -0.304181,
+        0.928065176673018,
+        0.9529211945765718,
+        0.0,
+        0.0,
+        0.3032180682722575
+      ],
+      "yaw_deg": 35.3019814,
+      "min_previous_xy_mm": 3.0596011439202764
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_16",
+      "band": "hard",
+      "truth": [
+        0.3544191,
+        -0.3085937,
+        0.928065176673018,
+        0.9507593303531372,
+        0.0,
+        0.0,
+        0.3099301465595985
+      ],
+      "yaw_deg": 36.1100417,
+      "min_previous_xy_mm": 3.4889831441266477
+    },
+    {
+      "object_id": "004",
+      "scene": "P54S_004_hard_17",
+      "band": "hard",
+      "truth": [
+        0.3450479,
+        -0.2777497,
+        0.928065176673018,
+        0.9545547130146955,
+        0.0,
+        0.0,
+        0.2980357358798309
+      ],
+      "yaw_deg": 34.679326,
+      "min_previous_xy_mm": 3.1982893427580614
+    }
+  ],
+  "expected_scene_count": 36,
+  "expected_pairs": 36,
+  "localization": "TASK32 known can/bottle estimator; TASK36 upright box registration; shared observation; no resampling after any localization or planning outcome",
+  "comparison": "fixed and frozen TASK53 feedback; identical candidates, simulated perception, planning, grasp control and physics; one attempt per method",
+  "metrics": {
+    "primary": "upright_place (existing qualified place plus final tilt <=5 deg; feedback must complete its support gate and retreat)",
+    "all_attempts": "all frozen candidate pairs; localization and planning rejection count as unsuccessful",
+    "conditional": "shared original Y2 stable lift measured before feedback at 8.4 s; report both methods on this same set",
+    "topple": "object +Z tilt >=45 deg continuously for >=0.10 s after 8.4 s; report first onset (carry/hold before 10.5, lowering before 11.4, after scheduled release) and final tilt; no-plan cases not evaluated for toppling",
+    "gated_hold": "feedback release was not permitted after stable lift; report separately from placement success",
+    "bootstrap": "paired scene-level bootstrap, stratified by object and band; 10000 repeats, fixed seed 541222, 95% percentile interval for upright success-rate difference over all frozen candidates"
+  },
+  "scope": "separate supplementary stress test motivated by rare baseline topples in P54; known sugar box, frozen tripod candidate; no controller or outcome-driven tuning; disjoint XY from both earlier cohorts",
+  "previous_independent_protocol_sha256": "4d9d16cb63ea001b322843cecb61b327f228ce79684ebfe91237e1b2826d89b0"
+}

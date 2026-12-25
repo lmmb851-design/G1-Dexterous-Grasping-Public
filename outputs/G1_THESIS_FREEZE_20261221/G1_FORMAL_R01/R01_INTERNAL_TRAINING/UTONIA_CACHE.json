@@ -1,0 +1,15 @@
+{
+  "encoder": "utonia_tiny",
+  "shape": [
+    5650,
+    486
+  ],
+  "input_sha256": "4650965f31b6eeed4b2712a444265d0fe34eb29c83e50cc9f86a84819842a240",
+  "weights_sha256": "e49a1944403d4ec3df459537fb7d5b132326736d0ebdb7c5a74868f3fa50d137",
+  "cache_sha256": "e36782a25aa8c28a87476be373d266d2b801168d17f160a72c14c94c8ed30e37",
+  "frozen": true,
+  "elapsed_s": 92.64402931602672,
+  "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+  "torch": "2.10.0+cu128",
+  "peak_bytes": 49296896
+}

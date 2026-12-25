@@ -1,0 +1,104 @@
+{
+  "overall": {
+    "group": "all",
+    "scenes": 36,
+    "pairs": 108,
+    "shared_plan": 89,
+    "shared_lift": 62,
+    "fixed_place": 51,
+    "feedback_place": 57,
+    "fixed_upright": 51,
+    "feedback_upright": 57,
+    "fixed_upright_among_lift": 51,
+    "feedback_upright_among_lift": 57,
+    "feedback_only_upright": 7,
+    "fixed_only_upright": 1,
+    "fixed_topple_after_lift": 1,
+    "feedback_topple_after_lift": 0,
+    "baseline_topple_recovered_upright": 0,
+    "baseline_topple_no_topple_but_failed": 1,
+    "baseline_topple_still_toppled": 0,
+    "newly_toppled": 0,
+    "feedback_gated_hold": 0,
+    "feedback_release_but_failed_upright": 5
+  },
+  "upright_difference_ci95_pp": [
+    0.9259259259259258,
+    9.25925925925926
+  ],
+  "topple_phase": {
+    "fixed": {
+      "hold_or_carry": 1
+    },
+    "feedback": {}
+  },
+  "feedback_lifted_but_failed_reasons": {
+    "lost_in_transit": 4,
+    "placement": 1
+  },
+  "normal_and_hard": [
+    {
+      "group": "normal",
+      "scenes": 18,
+      "pairs": 54,
+      "shared_plan": 54,
+      "shared_lift": 38,
+      "fixed_place": 29,
+      "feedback_place": 35,
+      "fixed_upright": 29,
+      "feedback_upright": 35,
+      "fixed_upright_among_lift": 29,
+      "feedback_upright_among_lift": 35,
+      "feedback_only_upright": 7,
+      "fixed_only_upright": 1,
+      "fixed_topple_after_lift": 0,
+      "feedback_topple_after_lift": 0,
+      "baseline_topple_recovered_upright": 0,
+      "baseline_topple_no_topple_but_failed": 0,
+      "baseline_topple_still_toppled": 0,
+      "newly_toppled": 0,
+      "feedback_gated_hold": 0,
+      "feedback_release_but_failed_upright": 3
+    },
+    {
+      "group": "hard",
+      "scenes": 18,
+      "pairs": 54,
+      "shared_plan": 35,
+      "shared_lift": 24,
+      "fixed_place": 22,
+      "feedback_place": 22,
+      "fixed_upright": 22,
+      "feedback_upright": 22,
+      "fixed_upright_among_lift": 22,
+      "feedback_upright_among_lift": 22,
+      "feedback_only_upright": 0,
+      "fixed_only_upright": 0,
+      "fixed_topple_after_lift": 1,
+      "feedback_topple_after_lift": 0,
+      "baseline_topple_recovered_upright": 0,
+      "baseline_topple_no_topple_but_failed": 1,
+      "baseline_topple_still_toppled": 0,
+      "newly_toppled": 0,
+      "feedback_gated_hold": 0,
+      "feedback_release_but_failed_upright": 2
+    }
+  ],
+  "min_previous_xy_mm": 3.0191597456908545,
+  "descriptive_end_phase": {
+    "fixed": {
+      "lifted": 62,
+      "end_upright": 61,
+      "end_upright_stable_supported": 61,
+      "scheduled_release_tilt_median_deg": 1.9115790153813448,
+      "scheduled_release_tilt_p95_deg": 13.83988751315949
+    },
+    "feedback": {
+      "lifted": 62,
+      "end_upright": 62,
+      "end_upright_stable_supported": 61,
+      "scheduled_release_tilt_median_deg": 0.32346698600801915,
+      "scheduled_release_tilt_p95_deg": 0.59294332364114
+    }
+  }
+}

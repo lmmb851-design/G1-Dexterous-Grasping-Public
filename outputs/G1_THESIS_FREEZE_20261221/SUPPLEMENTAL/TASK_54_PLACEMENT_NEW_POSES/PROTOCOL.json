@@ -1,0 +1,769 @@
+{
+  "study": "P54 independent known-object placement-pose validation",
+  "seed": 541221,
+  "objects": [
+    "002",
+    "004",
+    "021"
+  ],
+  "families": [
+    "original",
+    "side_right",
+    "tripod"
+  ],
+  "scenes_per_object_per_band": 6,
+  "minimum_xy_separation_mm": 3.0,
+  "bounds_xy_m_yaw_deg": {
+    "normal": [
+      [
+        0.28717924683411866,
+        0.34089710069087703
+      ],
+      [
+        -0.2927794684200012,
+        -0.2467342872938494
+      ],
+      [
+        -11.66879338968021,
+        10.210487833887218
+      ]
+    ],
+    "hard": [
+      [
+        0.3360786072187968,
+        0.3607234468312367
+      ],
+      [
+        -0.31201126015750036,
+        -0.2777200750305158
+      ],
+      [
+        18.154603929498645,
+        41.29347533612352
+      ]
+    ]
+  },
+  "history_pose_counts": {
+    "002": 204,
+    "004": 136,
+    "021": 156
+  },
+  "historical_sources_sha256": {
+    "R01_FROZEN_BATCH/train_base_SCENES.csv": "a8d3888d58dcbed5ae2d2546bdd190d7ce9754ff0f1d35ea34f184469082b41e",
+    "R01_FROZEN_BATCH/train_reserve_SCENES.csv": "2e6ebd8923d01fdb662a1b844d86ca9aeac4066b3d4713c87bdd8b3ac2ff90e6",
+    "outputs/TASK_23_G1_NEW_POSE_PAIR/PRESET.json": "40d1c7011229a31e197e5a36fee7bf9780f4e2ce9f4fec47cb2b85f9300d199a",
+    "outputs/TASK_23B_G1_EDGE_POSE_PAIR/PRESET.json": "7bdacd06bd52e5c0efe088c366f63d33776b730cd6fc8a7b3c5d4f2e40b25897",
+    "outputs/TASK_28_WAIST_HELDOUT/PROTOCOL.json": "c3e9fda3c7c8c51e10a4c92425b00db442b59491a673cbdf6f6c6a5cfc129276",
+    "outputs/TASK_30_WAIST_APPROACH_HELDOUT/PROTOCOL.json": "89d65630a975bd955f2c427e3ce46ba766b8e67e8343fbe7e781edb40bc903f2",
+    "outputs/TASK_31_BOTTLE_TRANSFER/PROTOCOL.json": "e40d45d5d2d848fb4b39aad644f99b6d16adde560584d2a0754f4fecbbe15217",
+    "outputs/TASK_11A_REVO_BENCH/REPEAT.csv": "3b47f97e4fb29e8b3fd1945f1c90424397826d86a5bd83a1c44dd74f779a6502",
+    "outputs/TASK_53_PLACEMENT_POSE_COMPENSATION/CASES.json": "39396315867747d0c36c3c18bd0c502c278a0fcce2562d94e139dd1c7b1f6258",
+    "R01_FROZEN_BATCH/PROTOCOL_FREEZE.json": "cb460ad55901121f62e8fb995d3ef773e9d2f79247868af1b789d93b8ed7cb04",
+    "outputs/TASK_36_RANKING_LABEL_EXPANSION/PROTOCOL.json": "29be89c04d65f9ce306a24690b938f0d87bc984b8812e3172ca7eb03f49a6e3f"
+  },
+  "runtime_source_sha256": {
+    "TASK_53_PLACEMENT_POSE_COMPENSATION/controller.py": "dd686c92f62a75b7adecac74901cd0f6ca8f300fb392e0c685d5b503108adbd1",
+    "TASK_53_PLACEMENT_POSE_COMPENSATION/run.py": "126959ff5bdd6397b149f6e6a51371aee3a98dd78e02ba8d9fdf7ce3ccae86e1",
+    "TASK_36_RANKING_LABEL_EXPANSION/run.py": "a4d7afdb58b4b36f96f6ba6e4c1bdc388441a10378e12615ffeb684040d222bb",
+    "TASK_35_CANDIDATE_DIVERSITY/run.py": "541ddba2ba0d6cc647032d3826aba2d43e5dd907c8244a0871eaa162bccd05a1",
+    "TASK_32_RGBD_POSE_PAIR/run.py": "d4bcb652ebc83bb1c6dc018f3e364f494a5307fb5d9769b67b3437e55f5e241a",
+    "TASK_26_WAIST_DYNAMIC/run.py": "da98c497185384a58368fd9464fed31a45f8d149ac3b93c91a9b2146ca802e34",
+    "TASK_11A_REVO_BENCH/run.py": "cc50dfce0edab1d47896241473ad341aa2aebfe2c6e5f27d677eb025d15dc6ae",
+    "TASK_11A_REVO_BENCH/monitor.cpp": "54b2d69be4947a69d3c8ad6840a22952bd2cbb31789d54266d0dfc617f812915"
+  },
+  "reference_candidates": {
+    "002": {
+      "palm_relative_pose": [
+        -0.0728980376844291,
+        -0.03128350656708198,
+        0.023268140802853776,
+        0.6245040928824948,
+        0.4976637532926478,
+        0.3890648280426043,
+        0.4592972743353326
+      ],
+      "approach_direction": [
+        0.1566798486770348,
+        0.9861978105445419,
+        -0.053528529735963844
+      ],
+      "pregrasp_distance": 0.07137381633366396,
+      "hand_pregrasp_6d": [
+        0.08994770764746701,
+        0.1522481097081338,
+        0.0,
+        0.05409571418864245,
+        0.0,
+        0.11804924786754883
+      ],
+      "hand_close_6d": [
+        0.31558498097414744,
+        0.6882088563162161,
+        1.1200651481352324,
+        1.396460239947065,
+        1.354402234270745,
+        1.014108761619913
+      ],
+      "source": "coarse"
+    },
+    "004": {
+      "palm_relative_pose": [
+        -0.0841211793940031,
+        -0.02287357869497802,
+        0.0006318298217123949,
+        0.5695582166483009,
+        0.5053632389341812,
+        0.4222914567236971,
+        0.49181435538273877
+      ],
+      "approach_direction": [
+        0.0374657183380376,
+        0.999297809872941,
+        -0.0004551181809260157
+      ],
+      "pregrasp_distance": 0.08067161319528807,
+      "hand_pregrasp_6d": [
+        0.035279816683761706,
+        0.2501985645790751,
+        0.02901597306201004,
+        0.08080052709786316,
+        0.08208809260934082,
+        0.01820733969395132
+      ],
+      "hand_close_6d": [
+        0.6034385973214351,
+        1.010558206485038,
+        1.1236260386905634,
+        1.327522393232786,
+        1.3831345984872057,
+        1.3562163042938928
+      ],
+      "source": "TASK05_Y2_004_041_1_0_0"
+    },
+    "021": {
+      "palm_relative_pose": [
+        -0.0639335494817599,
+        -0.03856582316709696,
+        -0.01942804286019339,
+        0.5429921250548445,
+        0.44558333274800926,
+        0.43801919491303787,
+        0.5610296165028502
+      ],
+      "approach_direction": [
+        -0.1337106095071482,
+        0.991015918168279,
+        -0.0029871127045806817
+      ],
+      "pregrasp_distance": 0.0763109084433219,
+      "hand_pregrasp_6d": [
+        0.014500526513022038,
+        0.20069464051587488,
+        0.1589667393357869,
+        0.12463569400602433,
+        0.10029124474113509,
+        0.05954380088770818
+      ],
+      "hand_close_6d": [
+        0.39475496331501037,
+        1.1059376362692654,
+        0.6524041929904341,
+        1.1135420751619203,
+        0.9985593242873076,
+        0.9013216105510553
+      ],
+      "source": "TASK05_Y2_021_058_8_3_0"
+    }
+  },
+  "scenes": [
+    {
+      "object_id": "002",
+      "scene": "P54_002_normal_00",
+      "band": "normal",
+      "truth": [
+        0.3007024,
+        -0.2903157,
+        0.910080074477504,
+        0.9976443699779982,
+        0.0,
+        0.0,
+        -0.06859818548039819
+      ],
+      "yaw_deg": -7.8669512,
+      "min_previous_xy_mm": 4.6462820082297815
+    },
+    {
+      "object_id": "002",
+      "scene": "P54_002_normal_01",
+      "band": "normal",
+      "truth": [
+        0.2888374,
+        -0.2510498,
+        0.910080074477504,
+        0.9972610946329238,
+        0.0,
+        0.0,
+        -0.07396153819075568
+      ],
+      "yaw_deg": -8.4831142,
+      "min_previous_xy_mm": 4.686432385087831
+    },
+    {
+      "object_id": "002",
+      "scene": "P54_002_normal_02",
+      "band": "normal",
+      "truth": [
+        0.3091873,
+        -0.2699598,
+        0.910080074477504,
+        0.9995877794028925,
+        0.0,
+        0.0,
+        0.02871012484115058
+      ],
+      "yaw_deg": 3.2903901,
+      "min_previous_xy_mm": 4.587073146353765
+    },
+    {
+      "object_id": "002",
+      "scene": "P54_002_normal_03",
+      "band": "normal",
+      "truth": [
+        0.3226505,
+        -0.246859,
+        0.910080074477504,
+        0.999947022388823,
+        0.0,
+        0.0,
+        0.010293318984981923
+      ],
+      "yaw_deg": 1.1795483,
+      "min_previous_xy_mm": 3.889366346848774
+    },
+    {
+      "object_id": "002",
+      "scene": "P54_002_normal_04",
+      "band": "normal",
+      "truth": [
+        0.2937152,
+        -0.2850628,
+        0.910080074477504,
+        0.9975971031886893,
+        0.0,
+        0.0,
+        -0.0692821745439302
+      ],
+      "yaw_deg": -7.9455175,
+      "min_previous_xy_mm": 3.0991029734296127
+    },
+    {
+      "object_id": "002",
+      "scene": "P54_002_normal_05",
+      "band": "normal",
+      "truth": [
+        0.3211355,
+        -0.2711815,
+        0.910080074477504,
+        0.9964356839542412,
+        0.0,
+        0.0,
+        0.0843559585485435
+      ],
+      "yaw_deg": 9.677982,
+      "min_previous_xy_mm": 5.027780762921175
+    },
+    {
+      "object_id": "002",
+      "scene": "P54_002_hard_00",
+      "band": "hard",
+      "truth": [
+        0.359246,
+        -0.2862797,
+        0.910080074477504,
+        0.9655808877295201,
+        0.0,
+        0.0,
+        0.2601029589440919
+      ],
+      "yaw_deg": 30.1523429,
+      "min_previous_xy_mm": 3.181615492167496
+    },
+    {
+      "object_id": "002",
+      "scene": "P54_002_hard_01",
+      "band": "hard",
+      "truth": [
+        0.3532029,
+        -0.307965,
+        0.910080074477504,
+        0.9448640210483857,
+        0.0,
+        0.0,
+        0.32746294710741797
+      ],
+      "yaw_deg": 38.2297177,
+      "min_previous_xy_mm": 3.894323670420824
+    },
+    {
+      "object_id": "002",
+      "scene": "P54_002_hard_02",
+      "band": "hard",
+      "truth": [
+        0.3605478,
+        -0.3032609,
+        0.910080074477504,
+        0.9868027303701521,
+        0.0,
+        0.0,
+        0.16192705559607046
+      ],
+      "yaw_deg": 18.6375343,
+      "min_previous_xy_mm": 3.78260407655886
+    },
+    {
+      "object_id": "002",
+      "scene": "P54_002_hard_03",
+      "band": "hard",
+      "truth": [
+        0.3547114,
+        -0.3030288,
+        0.910080074477504,
+        0.9804061598922281,
+        0.0,
+        0.0,
+        0.19698670423501874
+      ],
+      "yaw_deg": 22.7216095,
+      "min_previous_xy_mm": 3.107685070916918
+    },
+    {
+      "object_id": "002",
+      "scene": "P54_002_hard_04",
+      "band": "hard",
+      "truth": [
+        0.3603518,
+        -0.2891753,
+        0.910080074477504,
+        0.9718104054217016,
+        0.0,
+        0.0,
+        0.23576372900450124
+      ],
+      "yaw_deg": 27.2732925,
+      "min_previous_xy_mm": 4.46062390254992
+    },
+    {
+      "object_id": "002",
+      "scene": "P54_002_hard_05",
+      "band": "hard",
+      "truth": [
+        0.3578651,
+        -0.300018,
+        0.910080074477504,
+        0.9793992442640979,
+        0.0,
+        0.0,
+        0.20193345521461775
+      ],
+      "yaw_deg": 23.3000901,
+      "min_previous_xy_mm": 3.390483104219843
+    },
+    {
+      "object_id": "004",
+      "scene": "P54_004_normal_00",
+      "band": "normal",
+      "truth": [
+        0.3118211,
+        -0.2629752,
+        0.928065176673018,
+        0.9966408173897584,
+        0.0,
+        0.0,
+        -0.08189677107599741
+      ],
+      "yaw_deg": -9.3952011,
+      "min_previous_xy_mm": 4.710368414466116
+    },
+    {
+      "object_id": "004",
+      "scene": "P54_004_normal_01",
+      "band": "normal",
+      "truth": [
+        0.2958955,
+        -0.2844595,
+        0.928065176673018,
+        0.9969592587622464,
+        0.0,
+        0.0,
+        -0.07792455561780309
+      ],
+      "yaw_deg": -8.9385581,
+      "min_previous_xy_mm": 3.781904320577198
+    },
+    {
+      "object_id": "004",
+      "scene": "P54_004_normal_02",
+      "band": "normal",
+      "truth": [
+        0.3045167,
+        -0.2640538,
+        0.928065176673018,
+        0.9966323605854267,
+        0.0,
+        0.0,
+        0.08199962093765992
+      ],
+      "yaw_deg": 9.4070266,
+      "min_previous_xy_mm": 3.6987367167723173
+    },
+    {
+      "object_id": "004",
+      "scene": "P54_004_normal_03",
+      "band": "normal",
+      "truth": [
+        0.3359046,
+        -0.2667827,
+        0.928065176673018,
+        0.9979140682502144,
+        0.0,
+        0.0,
+        -0.06455627303605928
+      ],
+      "yaw_deg": -7.4027519,
+      "min_previous_xy_mm": 5.35625378412934
+    },
+    {
+      "object_id": "004",
+      "scene": "P54_004_normal_04",
+      "band": "normal",
+      "truth": [
+        0.2887889,
+        -0.2512692,
+        0.928065176673018,
+        0.9969180158468892,
+        0.0,
+        0.0,
+        0.0784504281690139
+      ],
+      "yaw_deg": 8.9990037,
+      "min_previous_xy_mm": 3.7098144333645404
+    },
+    {
+      "object_id": "004",
+      "scene": "P54_004_normal_05",
+      "band": "normal",
+      "truth": [
+        0.2905481,
+        -0.2715167,
+        0.928065176673018,
+        0.9980361742434247,
+        0.0,
+        0.0,
+        0.06264020195967127
+      ],
+      "yaw_deg": 7.1827409,
+      "min_previous_xy_mm": 4.358215019936479
+    },
+    {
+      "object_id": "004",
+      "scene": "P54_004_hard_00",
+      "band": "hard",
+      "truth": [
+        0.3396112,
+        -0.2947807,
+        0.928065176673018,
+        0.9489909470368463,
+        0.0,
+        0.0,
+        0.31530331815905405
+      ],
+      "yaw_deg": 36.7582516,
+      "min_previous_xy_mm": 3.3475881974938346
+    },
+    {
+      "object_id": "004",
+      "scene": "P54_004_hard_01",
+      "band": "hard",
+      "truth": [
+        0.343745,
+        -0.3118596,
+        0.928065176673018,
+        0.9873812563173017,
+        0.0,
+        0.0,
+        0.1583611526646201
+      ],
+      "yaw_deg": 18.2235689,
+      "min_previous_xy_mm": 4.187461728780361
+    },
+    {
+      "object_id": "004",
+      "scene": "P54_004_hard_02",
+      "band": "hard",
+      "truth": [
+        0.3527759,
+        -0.286732,
+        0.928065176673018,
+        0.9810408013992297,
+        0.0,
+        0.0,
+        0.19380130543924956
+      ],
+      "yaw_deg": 22.3494154,
+      "min_previous_xy_mm": 3.6660349752743575
+    },
+    {
+      "object_id": "004",
+      "scene": "P54_004_hard_03",
+      "band": "hard",
+      "truth": [
+        0.340661,
+        -0.2831198,
+        0.928065176673018,
+        0.9641137132229232,
+        0.0,
+        0.0,
+        0.2654896381697543
+      ],
+      "yaw_deg": 30.7920984,
+      "min_previous_xy_mm": 3.3733799608108743
+    },
+    {
+      "object_id": "004",
+      "scene": "P54_004_hard_04",
+      "band": "hard",
+      "truth": [
+        0.3361117,
+        -0.2941344,
+        0.928065176673018,
+        0.9593032214109071,
+        0.0,
+        0.0,
+        0.28237799027306665
+      ],
+      "yaw_deg": 32.804364,
+      "min_previous_xy_mm": 3.755116223234673
+    },
+    {
+      "object_id": "004",
+      "scene": "P54_004_hard_05",
+      "band": "hard",
+      "truth": [
+        0.3600274,
+        -0.2846401,
+        0.928065176673018,
+        0.9579201467419414,
+        0.0,
+        0.0,
+        0.28703482796674246
+      ],
+      "yaw_deg": 33.361037,
+      "min_previous_xy_mm": 3.271689827902413
+    },
+    {
+      "object_id": "021",
+      "scene": "P54_021_normal_00",
+      "band": "normal",
+      "truth": [
+        0.293148,
+        -0.277745,
+        0.9652370999752536,
+        0.9990080956440747,
+        0.0,
+        0.0,
+        0.044528921361283426
+      ],
+      "yaw_deg": 5.1043263,
+      "min_previous_xy_mm": 3.732659466117973
+    },
+    {
+      "object_id": "021",
+      "scene": "P54_021_normal_01",
+      "band": "normal",
+      "truth": [
+        0.3195267,
+        -0.2672274,
+        0.9652370999752536,
+        0.9999989106122571,
+        0.0,
+        0.0,
+        -0.0014760671729748826
+      ],
+      "yaw_deg": -0.1691449,
+      "min_previous_xy_mm": 4.487002288833798
+    },
+    {
+      "object_id": "021",
+      "scene": "P54_021_normal_02",
+      "band": "normal",
+      "truth": [
+        0.3248102,
+        -0.2488287,
+        0.9652370999752536,
+        0.9979998639001212,
+        0.0,
+        0.0,
+        0.06321607117924687
+      ],
+      "yaw_deg": 7.2488617,
+      "min_previous_xy_mm": 3.1146164852193445
+    },
+    {
+      "object_id": "021",
+      "scene": "P54_021_normal_03",
+      "band": "normal",
+      "truth": [
+        0.3105349,
+        -0.255792,
+        0.9652370999752536,
+        0.99994408781431,
+        0.0,
+        0.0,
+        0.010574556501696064
+      ],
+      "yaw_deg": 1.2117775,
+      "min_previous_xy_mm": 5.163223384669659
+    },
+    {
+      "object_id": "021",
+      "scene": "P54_021_normal_04",
+      "band": "normal",
+      "truth": [
+        0.2878587,
+        -0.2523593,
+        0.9652370999752536,
+        0.9983716469844031,
+        0.0,
+        0.0,
+        -0.05704432046795266
+      ],
+      "yaw_deg": -6.540348,
+      "min_previous_xy_mm": 4.832740105778482
+    },
+    {
+      "object_id": "021",
+      "scene": "P54_021_normal_05",
+      "band": "normal",
+      "truth": [
+        0.3047107,
+        -0.2495696,
+        0.9652370999752536,
+        0.9949193122478059,
+        0.0,
+        0.0,
+        -0.1006755288853896
+      ],
+      "yaw_deg": -11.5561435,
+      "min_previous_xy_mm": 4.733711947298866
+    },
+    {
+      "object_id": "021",
+      "scene": "P54_021_hard_00",
+      "band": "hard",
+      "truth": [
+        0.3582342,
+        -0.3048257,
+        0.9652370999752536,
+        0.948049441572558,
+        0.0,
+        0.0,
+        0.3181230207544889
+      ],
+      "yaw_deg": 37.0989021,
+      "min_previous_xy_mm": 3.0191597456908545
+    },
+    {
+      "object_id": "021",
+      "scene": "P54_021_hard_01",
+      "band": "hard",
+      "truth": [
+        0.3390431,
+        -0.2991062,
+        0.9652370999752536,
+        0.9580697253977852,
+        0.0,
+        0.0,
+        0.28653516586313177
+      ],
+      "yaw_deg": 33.3012694,
+      "min_previous_xy_mm": 3.554805785130903
+    },
+    {
+      "object_id": "021",
+      "scene": "P54_021_hard_02",
+      "band": "hard",
+      "truth": [
+        0.3398865,
+        -0.2951187,
+        0.9652370999752536,
+        0.948657150962062,
+        0.0,
+        0.0,
+        0.3163061964750983
+      ],
+      "yaw_deg": 36.8793714,
+      "min_previous_xy_mm": 3.622686286445475
+    },
+    {
+      "object_id": "021",
+      "scene": "P54_021_hard_03",
+      "band": "hard",
+      "truth": [
+        0.3468708,
+        -0.2836042,
+        0.9652370999752536,
+        0.9706196458642556,
+        0.0,
+        0.0,
+        0.2406189997950014
+      ],
+      "yaw_deg": 27.8461542,
+      "min_previous_xy_mm": 4.383728989114141
+    },
+    {
+      "object_id": "021",
+      "scene": "P54_021_hard_04",
+      "band": "hard",
+      "truth": [
+        0.3433963,
+        -0.3109267,
+        0.9652370999752536,
+        0.9657844870494282,
+        0.0,
+        0.0,
+        0.25934595538522054
+      ],
+      "yaw_deg": 30.062514,
+      "min_previous_xy_mm": 3.336375953036504
+    },
+    {
+      "object_id": "021",
+      "scene": "P54_021_hard_05",
+      "band": "hard",
+      "truth": [
+        0.3380885,
+        -0.283011,
+        0.9652370999752536,
+        0.9582742823731977,
+        0.0,
+        0.0,
+        0.285850310026302
+      ],
+      "yaw_deg": 33.2193648,
+      "min_previous_xy_mm": 3.323600689011827
+    }
+  ],
+  "expected_scene_count": 36,
+  "expected_pairs": 108,
+  "localization": "TASK32 known can/bottle estimator; TASK36 upright box registration; shared observation; no resampling after any localization or planning outcome",
+  "comparison": "fixed and frozen TASK53 feedback; identical candidates, simulated perception, planning, grasp control and physics; one attempt per method",
+  "metrics": {
+    "primary": "upright_place (existing qualified place plus final tilt <=5 deg; feedback must complete its support gate and retreat)",
+    "all_attempts": "all frozen candidate pairs; localization and planning rejection count as unsuccessful",
+    "conditional": "shared original Y2 stable lift measured before feedback at 8.4 s; report both methods on this same set",
+    "topple": "object +Z tilt >=45 deg continuously for >=0.10 s after 8.4 s; report first onset (carry/hold before 10.5, lowering before 11.4, after scheduled release) and final tilt; no-plan cases not evaluated for toppling",
+    "gated_hold": "feedback release was not permitted after stable lift; report separately from placement success",
+    "bootstrap": "paired scene-level bootstrap, stratified by object and band; 10000 repeats, fixed seed 541222, 95% percentile interval for upright success-rate difference over all frozen candidates"
+  },
+  "scope": "new poses of three known objects; no independent-test object, no parameter tuning after freeze; this is simulated ideal object-pose feedback"
+}

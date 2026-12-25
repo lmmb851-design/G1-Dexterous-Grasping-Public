@@ -1,0 +1,169 @@
+{
+  "rows": 5650,
+  "shapes": {
+    "x": [
+      5650,
+      30
+    ],
+    "cloud_m": [
+      5650,
+      256,
+      3
+    ],
+    "local": [
+      5650,
+      72
+    ]
+  },
+  "counts_by_object": {
+    "002": {
+      "rows": 560,
+      "positive": 334,
+      "negative": 226,
+      "min_raw_points": 8334,
+      "max_raw_points": 10829
+    },
+    "003": {
+      "rows": 466,
+      "positive": 0,
+      "negative": 466,
+      "min_raw_points": 15659,
+      "max_raw_points": 22152
+    },
+    "004": {
+      "rows": 499,
+      "positive": 241,
+      "negative": 258,
+      "min_raw_points": 8534,
+      "max_raw_points": 11399
+    },
+    "005": {
+      "rows": 466,
+      "positive": 386,
+      "negative": 80,
+      "min_raw_points": 3494,
+      "max_raw_points": 4967
+    },
+    "006": {
+      "rows": 491,
+      "positive": 293,
+      "negative": 198,
+      "min_raw_points": 7242,
+      "max_raw_points": 9693
+    },
+    "009": {
+      "rows": 381,
+      "positive": 1,
+      "negative": 380,
+      "min_raw_points": 2790,
+      "max_raw_points": 4041
+    },
+    "010": {
+      "rows": 370,
+      "positive": 187,
+      "negative": 183,
+      "min_raw_points": 4163,
+      "max_raw_points": 5853
+    },
+    "013": {
+      "rows": 560,
+      "positive": 480,
+      "negative": 80,
+      "min_raw_points": 2270,
+      "max_raw_points": 3030
+    },
+    "017": {
+      "rows": 560,
+      "positive": 400,
+      "negative": 160,
+      "min_raw_points": 1781,
+      "max_raw_points": 2534
+    },
+    "018": {
+      "rows": 480,
+      "positive": 25,
+      "negative": 455,
+      "min_raw_points": 1001,
+      "max_raw_points": 1337
+    },
+    "021": {
+      "rows": 404,
+      "positive": 371,
+      "negative": 33,
+      "min_raw_points": 9359,
+      "max_raw_points": 12715
+    },
+    "022": {
+      "rows": 413,
+      "positive": 258,
+      "negative": 155,
+      "min_raw_points": 5650,
+      "max_raw_points": 9432
+    }
+  },
+  "internal_dev_scenes": 192,
+  "internal_fit_scenes": 768,
+  "internal_dev_rows": 1128,
+  "internal_fit_rows": 4522,
+  "raw_frame_count": 960,
+  "separate_validation_objects": "not extracted; previously frozen 4 instances stay separate",
+  "blind_test_objects_touched": 0,
+  "label_balance": {
+    "positive": 2976,
+    "negative": 2674
+  },
+  "outcome_stages": {
+    "complete": 2671,
+    "lift_or_hold": 2416,
+    "carry_or_placement": 305,
+    "planning": 1070,
+    "lift_quality_gate": 258
+  },
+  "local_stats": {
+    "constant_local_columns": 0,
+    "min_raw_points": 1001,
+    "max_raw_points": 22152
+  },
+  "historical_numerical_parity": [
+    [
+      "002",
+      6,
+      "original",
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      "004",
+      0,
+      "original",
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      "021",
+      6,
+      "original",
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  ],
+  "feature_input_keys": [
+    "object_id",
+    "scene",
+    "pose",
+    "estimate"
+  ],
+  "geometry": "pre-grasp scene RGB-D depth, camera calibration, estimated object pose and nominal hand FK; no execution signals or ground-truth pose"
+}

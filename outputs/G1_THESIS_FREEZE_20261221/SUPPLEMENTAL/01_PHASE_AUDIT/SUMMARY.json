@@ -1,0 +1,27 @@
+{
+  "replay_verdict_differences": [],
+  "counts": {
+    "002": {
+      "localized": 10,
+      "plan": 10,
+      "stable_lift": 10,
+      "carry": 10,
+      "place": 10,
+      "first_failures": {
+        "none": 10
+      }
+    },
+    "021": {
+      "localized": 10,
+      "plan": 8,
+      "stable_lift": 8,
+      "carry": 8,
+      "place": 6,
+      "first_failures": {
+        "final_pose": 2,
+        "none": 6,
+        "planning": 2
+      }
+    }
+  }
+}

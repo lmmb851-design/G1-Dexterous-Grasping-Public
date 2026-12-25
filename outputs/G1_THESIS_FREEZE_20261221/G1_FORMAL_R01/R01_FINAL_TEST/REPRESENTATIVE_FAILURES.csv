@@ -1,0 +1,12 @@
+object,scene,family,stage,reason,rgbd,trace
+001,R01_001_normal_000,low,after_lift,placement,runs/001/001_R01_001_normal_000_rgbd.npz,runs/001/001_R01_001_normal_000_1_expand_from_upright.npz
+012,R01_012_normal_000,original,unstable_lift,unexpected_collision,runs/012/012_R01_012_normal_000_rgbd.npz,runs/012/012_R01_012_normal_000_0_expand_from_upright.npz
+012,R01_012_normal_000,low,planning,collision:scene_task2_table+right_wrist_yaw_link,runs/012/012_R01_012_normal_000_rgbd.npz,
+012,R01_012_normal_000,high,after_lift,lost_in_transit,runs/012/012_R01_012_normal_000_rgbd.npz,runs/012/012_R01_012_normal_000_2_expand_from_upright.npz
+016,R01_016_normal_000,low,unstable_lift,ok,runs/016/016_R01_016_normal_000_rgbd.npz,runs/016/016_R01_016_normal_000_1_expand_from_upright.npz
+016,R01_016_normal_001,original,after_lift,ok,runs/016/016_R01_016_normal_001_rgbd.npz,runs/016/016_R01_016_normal_001_0_expand_from_upright.npz
+016,R01_016_normal_014,side_left,planning,ik_5,runs/016/016_R01_016_normal_014_rgbd.npz,
+025,R01_025_normal_000,original,planning,clearance_lt_2mm,runs/025/025_R01_025_normal_000_rgbd.npz,
+025,R01_025_normal_000,high,unstable_lift,no_opposition,runs/025/025_R01_025_normal_000_rgbd.npz,runs/025/025_R01_025_normal_000_2_expand_from_upright.npz
+036,R01_036_normal_000,original,unstable_lift,lift_or_hold,runs/036/036_R01_036_normal_000_rgbd.npz,runs/036/036_R01_036_normal_000_0_expand_from_upright.npz
+036,R01_036_normal_007,side_left,planning,ik_3,runs/036/036_R01_036_normal_007_rgbd.npz,

@@ -1,0 +1,19 @@
+{
+  "ids": [
+    0,
+    2,
+    4,
+    6,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22
+  ],
+  "objects": {
+    "002": "TASK_30_WAIST_APPROACH_HELDOUT",
+    "021": "TASK_31_BOTTLE_TRANSFER"
+  },
+  "scope": "frozen subset before rendering; single object known type; simulated head depth, RGB logged only; upright model prior; can canonical yaw, bottle scan registration"
+}

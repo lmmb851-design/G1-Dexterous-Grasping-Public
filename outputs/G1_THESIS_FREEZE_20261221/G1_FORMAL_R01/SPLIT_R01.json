@@ -1,0 +1,157 @@
+{
+  "version": "FORMAL_R01_2026-12-19",
+  "status": "OBJECT_ROSTER_LOCKED__POSE_MANIFEST_PENDING",
+  "roster": {
+    "train": [
+      [
+        "002",
+        "主厨罐",
+        "罐"
+      ],
+      [
+        "003",
+        "饼干盒",
+        "盒"
+      ],
+      [
+        "004",
+        "糖盒",
+        "盒"
+      ],
+      [
+        "005",
+        "番茄汤罐",
+        "罐"
+      ],
+      [
+        "006",
+        "芥末瓶",
+        "瓶"
+      ],
+      [
+        "009",
+        "明胶盒",
+        "盒"
+      ],
+      [
+        "010",
+        "午餐肉罐",
+        "罐"
+      ],
+      [
+        "013",
+        "苹果",
+        "果实"
+      ],
+      [
+        "017",
+        "橙子",
+        "果实"
+      ],
+      [
+        "018",
+        "李子",
+        "果实"
+      ],
+      [
+        "021",
+        "清洁剂瓶",
+        "瓶"
+      ],
+      [
+        "022",
+        "玻璃清洁剂瓶",
+        "瓶"
+      ]
+    ],
+    "validation": [
+      [
+        "007",
+        "金枪鱼罐",
+        "低矮罐"
+      ],
+      [
+        "008",
+        "布丁盒",
+        "薄盒"
+      ],
+      [
+        "011",
+        "香蕉",
+        "弯曲果实"
+      ],
+      [
+        "014",
+        "柠檬",
+        "果实"
+      ]
+    ],
+    "locked_test": [
+      [
+        "001",
+        "薯片罐",
+        "高圆柱"
+      ],
+      [
+        "012",
+        "草莓",
+        "不规则小果"
+      ],
+      [
+        "016",
+        "梨",
+        "不规则果实"
+      ],
+      [
+        "025",
+        "马克杯",
+        "把手器皿"
+      ],
+      [
+        "036",
+        "木块",
+        "无纹理棱角"
+      ]
+    ]
+  },
+  "scene_seeds": {
+    "development_smoke": 192601,
+    "train": 192611,
+    "validation": 192621,
+    "locked_test": 192631
+  },
+  "model_seeds": [
+    37,
+    137,
+    237,
+    337,
+    437
+  ],
+  "per_object_scenes": {
+    "train": 80,
+    "validation": 24,
+    "locked_test": 30,
+    "train_prespecified_upper": 112
+  },
+  "balance": "1:1 normal and hard",
+  "candidate_families": [
+    "original",
+    "low",
+    "high",
+    "side_left",
+    "side_right",
+    "lighter_close",
+    "tripod"
+  ],
+  "baselines": {
+    "A": "uniform random",
+    "B": "geometry",
+    "C": "LR",
+    "D": "PointNet+MLP",
+    "E": "LR+local",
+    "F": "PointNet+MLP+local",
+    "G": "frozen Utonia+MLP",
+    "H": "frozen Utonia+MLP+local"
+  },
+  "dataset_source": "https://journals.sagepub.com/doi/10.1177/0278364917700714"
+}

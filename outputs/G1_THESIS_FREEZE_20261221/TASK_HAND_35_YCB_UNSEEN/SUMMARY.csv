@@ -1,0 +1,13 @@
+object,pool,scenes,plan,oracle_place,oracle_lift,lr_place,lr_lift,routes,routed_failures
+ALL,old,50,310,20,20,18,19,"{""oblique_staged"": 20, ""gentle_close"": 4, ""fallback"": 23, ""three_finger"": 3}","{""lift_or_hold"": 15, ""no_opposition"": 5, ""ok"": 3}"
+ALL,expanded,50,310,23,23,21,22,"{""oblique_staged"": 20, ""gentle_close"": 4, ""fallback"": 23, ""three_finger"": 3}","{""lift_or_hold"": 15, ""no_opposition"": 5}"
+029,old,10,60,0,0,0,0,"{""oblique_staged"": 10}","{""lift_or_hold"": 10}"
+029,expanded,10,60,0,0,0,0,"{""oblique_staged"": 10}","{""lift_or_hold"": 10}"
+051,old,10,60,0,0,0,0,"{""oblique_staged"": 10}","{""no_opposition"": 5, ""lift_or_hold"": 5}"
+051,expanded,10,60,0,0,0,0,"{""oblique_staged"": 10}","{""no_opposition"": 5, ""lift_or_hold"": 5}"
+055,old,10,70,10,10,10,10,"{""gentle_close"": 3, ""fallback"": 7}",{}
+055,expanded,10,70,10,10,10,10,"{""gentle_close"": 3, ""fallback"": 7}",{}
+058,old,10,60,0,0,0,0,"{""fallback"": 7, ""three_finger"": 3}","{""ok"": 3}"
+058,expanded,10,60,3,3,3,3,"{""fallback"": 7, ""three_finger"": 3}",{}
+061,old,10,60,10,10,8,9,"{""fallback"": 9, ""gentle_close"": 1}",{}
+061,expanded,10,60,10,10,8,9,"{""fallback"": 9, ""gentle_close"": 1}",{}
